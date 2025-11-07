@@ -71,3 +71,15 @@ L’étude montre également que l’expérience vécue renforce la conscience d
 
 Les variables économiques (revenu, âge) apparaissent moins déterminantes que prévu, mais leur effet tend à devenir plus visible dans des échantillons plus larges.  
 Enfin, la présence d’un grand nombre de valeurs nulles dans le CAP reflète une **méfiance institutionnelle** et un **manque de confiance** dans l’efficacité des politiques locales de prévention.
+
+
+
+## 📂 Structure du dépôt
+
+```bash
+📁 Evaluation_inondations_Angers/
+├── 📄 README.md                     # Présentation du projet
+├── 📄 Synthese_Cap_Inondations_Angers.docx  # Rapport complet
+├── 📊 data/                         # Données d’enquête et codes de variables
+├── 📈 scripts_R/                    # Scripts R : descriptives, ACM, Logit, régression
+└── 📎 annexes/   
