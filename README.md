@@ -80,6 +80,5 @@ Enfin, la présence d’un grand nombre de valeurs nulles dans le CAP reflète u
 📁 Evaluation_inondations_Angers/
 ├── 📄 README.md                     # Présentation du projet
 ├── 📄 Synthese_Cap_Inondations_Angers.docx  # Rapport complet
-├── 📊 data/                         # Données d’enquête et codes de variables
 ├── 📈 scripts_R/                    # Scripts R : descriptives, ACM, Logit, régression
-└── 📎 annexes/   
+ 
